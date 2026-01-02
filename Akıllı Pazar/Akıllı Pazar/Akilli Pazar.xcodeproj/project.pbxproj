@@ -1,0 +1,567 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		F5B790C22EFEA32E00F7818F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5B790AC2EFEA32B00F7818F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5B790B32EFEA32B00F7818F;
+			remoteInfo = "Akıllı Pazar";
+		};
+		F5B790CC2EFEA32E00F7818F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F5B790AC2EFEA32B00F7818F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5B790B32EFEA32B00F7818F;
+			remoteInfo = "Akıllı Pazar";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F5B790B42EFEA32B00F7818F /* Akilli Pazar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Akilli Pazar.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5B790C12EFEA32E00F7818F /* Akilli PazarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Akilli PazarTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5B790CB2EFEA32E00F7818F /* Akilli PazarUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Akilli PazarUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F5B790B62EFEA32B00F7818F /* Akilli Pazar */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Akilli Pazar";
+			sourceTree = "<group>";
+		};
+		F5B790C42EFEA32E00F7818F /* Akilli PazarTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Akilli PazarTests";
+			sourceTree = "<group>";
+		};
+		F5B790CE2EFEA32E00F7818F /* Akilli PazarUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Akilli PazarUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F5B790B12EFEA32B00F7818F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B790BE2EFEA32E00F7818F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B790C82EFEA32E00F7818F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F5B790AB2EFEA32B00F7818F = {
+			isa = PBXGroup;
+			children = (
+				F5B790B62EFEA32B00F7818F /* Akilli Pazar */,
+				F5B790C42EFEA32E00F7818F /* Akilli PazarTests */,
+				F5B790CE2EFEA32E00F7818F /* Akilli PazarUITests */,
+				F5B790B52EFEA32B00F7818F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F5B790B52EFEA32B00F7818F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5B790B42EFEA32B00F7818F /* Akilli Pazar.app */,
+				F5B790C12EFEA32E00F7818F /* Akilli PazarTests.xctest */,
+				F5B790CB2EFEA32E00F7818F /* Akilli PazarUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F5B790B32EFEA32B00F7818F /* Akilli Pazar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5B790D52EFEA32E00F7818F /* Build configuration list for PBXNativeTarget "Akilli Pazar" */;
+			buildPhases = (
+				F5B790B02EFEA32B00F7818F /* Sources */,
+				F5B790B12EFEA32B00F7818F /* Frameworks */,
+				F5B790B22EFEA32B00F7818F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F5B790B62EFEA32B00F7818F /* Akilli Pazar */,
+			);
+			name = "Akilli Pazar";
+			packageProductDependencies = (
+			);
+			productName = "Akıllı Pazar";
+			productReference = F5B790B42EFEA32B00F7818F /* Akilli Pazar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F5B790C02EFEA32E00F7818F /* Akilli PazarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5B790D82EFEA32E00F7818F /* Build configuration list for PBXNativeTarget "Akilli PazarTests" */;
+			buildPhases = (
+				F5B790BD2EFEA32E00F7818F /* Sources */,
+				F5B790BE2EFEA32E00F7818F /* Frameworks */,
+				F5B790BF2EFEA32E00F7818F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5B790C32EFEA32E00F7818F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F5B790C42EFEA32E00F7818F /* Akilli PazarTests */,
+			);
+			name = "Akilli PazarTests";
+			packageProductDependencies = (
+			);
+			productName = "Akıllı PazarTests";
+			productReference = F5B790C12EFEA32E00F7818F /* Akilli PazarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F5B790CA2EFEA32E00F7818F /* Akilli PazarUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5B790DB2EFEA32E00F7818F /* Build configuration list for PBXNativeTarget "Akilli PazarUITests" */;
+			buildPhases = (
+				F5B790C72EFEA32E00F7818F /* Sources */,
+				F5B790C82EFEA32E00F7818F /* Frameworks */,
+				F5B790C92EFEA32E00F7818F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F5B790CD2EFEA32E00F7818F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F5B790CE2EFEA32E00F7818F /* Akilli PazarUITests */,
+			);
+			name = "Akilli PazarUITests";
+			packageProductDependencies = (
+			);
+			productName = "Akıllı PazarUITests";
+			productReference = F5B790CB2EFEA32E00F7818F /* Akilli PazarUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F5B790AC2EFEA32B00F7818F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F5B790B32EFEA32B00F7818F = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F5B790C02EFEA32E00F7818F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F5B790B32EFEA32B00F7818F;
+					};
+					F5B790CA2EFEA32E00F7818F = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F5B790B32EFEA32B00F7818F;
+					};
+				};
+			};
+			buildConfigurationList = F5B790AF2EFEA32B00F7818F /* Build configuration list for PBXProject "Akilli Pazar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F5B790AB2EFEA32B00F7818F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F5B790B52EFEA32B00F7818F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F5B790B32EFEA32B00F7818F /* Akilli Pazar */,
+				F5B790C02EFEA32E00F7818F /* Akilli PazarTests */,
+				F5B790CA2EFEA32E00F7818F /* Akilli PazarUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F5B790B22EFEA32B00F7818F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B790BF2EFEA32E00F7818F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B790C92EFEA32E00F7818F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F5B790B02EFEA32B00F7818F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B790BD2EFEA32E00F7818F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5B790C72EFEA32E00F7818F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F5B790C32EFEA32E00F7818F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F5B790B32EFEA32B00F7818F /* Akilli Pazar */;
+			targetProxy = F5B790C22EFEA32E00F7818F /* PBXContainerItemProxy */;
+		};
+		F5B790CD2EFEA32E00F7818F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F5B790B32EFEA32B00F7818F /* Akilli Pazar */;
+			targetProxy = F5B790CC2EFEA32E00F7818F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F5B790D32EFEA32E00F7818F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F5B790D42EFEA32E00F7818F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F5B790D62EFEA32E00F7818F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Akilli-Pazar-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Fişleri taramak ve fiyatları okumak için kameraya ihtiyacımız var.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mirackar.1.Ak-ll--Pazar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F5B790D72EFEA32E00F7818F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Akilli-Pazar-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Fişleri taramak ve fiyatları okumak için kameraya ihtiyacımız var.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mirackar.1.Ak-ll--Pazar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F5B790D92EFEA32E00F7818F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mirackar.1.Ak-ll--PazarTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Akilli Pazar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Akilli Pazar";
+			};
+			name = Debug;
+		};
+		F5B790DA2EFEA32E00F7818F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mirackar.1.Ak-ll--PazarTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Akilli Pazar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Akilli Pazar";
+			};
+			name = Release;
+		};
+		F5B790DC2EFEA32E00F7818F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mirackar.1.Ak-ll--PazarUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Akıllı Pazar";
+			};
+			name = Debug;
+		};
+		F5B790DD2EFEA32E00F7818F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 343UBHKPYL;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.mirackar.1.Ak-ll--PazarUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Akıllı Pazar";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F5B790AF2EFEA32B00F7818F /* Build configuration list for PBXProject "Akilli Pazar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5B790D32EFEA32E00F7818F /* Debug */,
+				F5B790D42EFEA32E00F7818F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5B790D52EFEA32E00F7818F /* Build configuration list for PBXNativeTarget "Akilli Pazar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5B790D62EFEA32E00F7818F /* Debug */,
+				F5B790D72EFEA32E00F7818F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5B790D82EFEA32E00F7818F /* Build configuration list for PBXNativeTarget "Akilli PazarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5B790D92EFEA32E00F7818F /* Debug */,
+				F5B790DA2EFEA32E00F7818F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5B790DB2EFEA32E00F7818F /* Build configuration list for PBXNativeTarget "Akilli PazarUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5B790DC2EFEA32E00F7818F /* Debug */,
+				F5B790DD2EFEA32E00F7818F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F5B790AC2EFEA32B00F7818F /* Project object */;
+}

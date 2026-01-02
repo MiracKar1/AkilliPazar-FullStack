@@ -1,0 +1,19 @@
+# Python Gereksiz Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal Ortam (Bunu yüklemeyiz, çok yer kaplar)
+venv/
+env/
+.env
+
+# Mac Gereksiz Dosyaları
+.DS_Store
+
+# Veritabanı dosyaları (Eğer SQLite kullanıyorsan)
+*.sqlite3
+*.db
+
+# Kişisel Notlar veya loglar
+*.log
